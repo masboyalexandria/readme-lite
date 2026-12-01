@@ -10,7 +10,10 @@
 
 README Lite is a free agent skill on Agensi — one-click install for Claude Code and other AI agents:
 
-**👉 https://www.agensi.io/creators/masboyalexandria**
+**👉 https://www.agensi.io/r/MASBOY?to=/creators/masboyalexandria**
+
+Links to Agensi on this page are affiliate links — if you join through them, I earn a commission on purchases for 6 months at no extra cost to you.
+
 
 *(The direct listing link will be added here as soon as the listing finishes review. This repo contains the full skill source — clone it and run it today.)*
 
@@ -66,9 +69,9 @@ The scan reads files, it does not execute code — a broken script in `package.j
 
 ## Pro version: Release Pack Pro ($12.99)
 
-Documenting the repo is step one. **Release Pack Pro** takes it from there: split commits into a clean release, with the changelog and release notes generated from real git history. Find it on the creator profile: https://www.agensi.io/creators/masboyalexandria
+Documenting the repo is step one. **Release Pack Pro** takes it from there: split commits into a clean release, with the changelog and release notes generated from real git history. Find it on the creator profile: https://www.agensi.io/r/MASBOY?to=/creators/masboyalexandria
 
-Pairs well with [Landing Page Builder](https://www.agensi.io/skills/landing-page-builder-copy-design-in-one-file) ($12.74 deal, was $14.99) — turn the finished README's pitch and features into a one-file landing page: document the repo → ship the release → give it a public face.
+Pairs well with [Landing Page Builder](https://www.agensi.io/r/MASBOY?to=/skills/landing-page-builder-copy-design-in-one-file) ($12.74 deal, was $14.99) — turn the finished README's pitch and features into a one-file landing page: document the repo → ship the release → give it a public face.
 
 ## License
 
