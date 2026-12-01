@@ -1,6 +1,6 @@
 <img src="logo.png" width="120" alt="README Lite logo">
 
-# README Lite — Repo README in One Pass
+# README Generator — A README People Actually Read
 
 **Point it at a repo and get a README drafted from real facts — correct install command for your package manager, real run scripts, modules with exports cited by path, env vars documented by name — scored against a 10-element completeness checklist, with every unprovable gap marked as an explicit placeholder instead of invented prose.**
 
@@ -8,18 +8,18 @@
 
 ## Get it on Agensi (free)
 
-README Lite is a free agent skill on Agensi — one-click install for Claude Code and other AI agents:
+README Generator is a free agent skill on Agensi — one-click install for Claude Code and other AI agents:
 
-**👉 https://www.agensi.io/r/MASBOY?to=/creators/masboyalexandria**
+**👉 https://www.agensi.io/r/MASBOY?to=/skills/readme-generator-a-readme-people-actually-read**
 
 Links to Agensi on this page are affiliate links — if you join through them, I earn a commission on purchases for 6 months at no extra cost to you.
 
 
-*(The direct listing link will be added here as soon as the listing finishes review. This repo contains the full skill source — clone it and run it today.)*
+*(This repo contains the full skill source — clone it and run it today.)*
 
 ## What it does
 
-Most generated READMEs are template filler: "blazing fast", features that don't exist, `npm install` instructions for a pnpm repo, badges for services the project never used. README Lite works the other way around. It scans your actual repository first — manifest, lockfile, scripts, source modules, environment variables, license — and writes the README from what it finds. What it cannot prove, it marks: `[PITCH NEEDED: …]`, `[LICENSE NEEDED: …]`. You fill five honest placeholders instead of deleting twenty invented claims.
+Most generated READMEs are template filler: "blazing fast", features that don't exist, `npm install` instructions for a pnpm repo, badges for services the project never used. README Generator works the other way around. It scans your actual repository first — manifest, lockfile, scripts, source modules, environment variables, license — and writes the README from what it finds. What it cannot prove, it marks: `[PITCH NEEDED: …]`, `[LICENSE NEEDED: …]`. You fill five honest placeholders instead of deleting twenty invented claims.
 
 What the draft contains:
 
@@ -67,9 +67,9 @@ To use it as an agent skill, load `skills/readme-lite/SKILL.md` into your agent 
 
 The scan reads files, it does not execute code — a broken script in `package.json` is documented as-is, so review before publishing. Export detection is regex-based and can miss dynamic exports; the Features list is a prunable starting point, not a full API reference. Monorepos: scan each package directory. The score measures presence of elements, not prose quality — a 6/10 draft with honest placeholders beats a padded 10/10.
 
-## Pro version: Release Pack Pro ($12.99)
+## Pro version: Release Pack ($12.99)
 
-Documenting the repo is step one. **Release Pack Pro** takes it from there: split commits into a clean release, with the changelog and release notes generated from real git history. Find it on the creator profile: https://www.agensi.io/r/MASBOY?to=/creators/masboyalexandria
+Documenting the repo is step one. **Release Pack** takes it from there: split commits into a clean release, with the changelog and release notes generated from real git history. Get it on Agensi: https://www.agensi.io/r/MASBOY?to=/skills/release-pack-changelog-version-bump-and-notes-in-one-go
 
 Pairs well with [Landing Page Builder](https://www.agensi.io/r/MASBOY?to=/skills/landing-page-builder-copy-design-in-one-file) ($12.74 deal, was $14.99) — turn the finished README's pitch and features into a one-file landing page: document the repo → ship the release → give it a public face.
 
