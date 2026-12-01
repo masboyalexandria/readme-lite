@@ -1,0 +1,132 @@
+{
+  "tool": "README Lite",
+  "repo": "/home/hatch/workspace/solana-perps/app",
+  "title": "PredArena",
+  "facts": {
+    "name": "app",
+    "description": null,
+    "version": "0.1.0",
+    "private": true,
+    "packageManager": "pnpm",
+    "installCommand": "pnpm install",
+    "scripts": {
+      "dev": "next dev",
+      "build": "next build",
+      "start": "next start",
+      "lint": "eslint"
+    },
+    "entryPoints": [],
+    "modules": [
+      {
+        "path": "app/layout.tsx",
+        "exports": [
+          "metadata",
+          "default"
+        ]
+      },
+      {
+        "path": "app/page.tsx",
+        "exports": [
+          "default"
+        ]
+      },
+      {
+        "path": "src/lib/pm-amm-helpers.ts",
+        "exports": [
+          "MarketState",
+          "marketState",
+          "SwapQuote",
+          "quoteSwap",
+          "minOutput",
+          "fetchMarkets"
+        ]
+      }
+    ],
+    "envVars": [],
+    "envSources": [],
+    "testCommand": null,
+    "testFiles": [],
+    "license": null,
+    "licenseFile": null,
+    "contributing": false,
+    "repository": null,
+    "homepage": null,
+    "existingReadme": "README.md",
+    "existingReadmeHeadings": [
+      "Getting Started",
+      "or",
+      "or",
+      "or",
+      "Learn More",
+      "Deploy on Vercel"
+    ]
+  },
+  "checklist": [
+    {
+      "element": "pitch",
+      "status": "placeholder",
+      "evidence": "no description in package.json/pyproject/Cargo.toml"
+    },
+    {
+      "element": "install",
+      "status": "present",
+      "evidence": "pnpm install (package manager: pnpm)"
+    },
+    {
+      "element": "usage example",
+      "status": "present",
+      "evidence": "scripts: dev, start"
+    },
+    {
+      "element": "features",
+      "status": "present",
+      "evidence": "3 module(s) with exports found"
+    },
+    {
+      "element": "structure",
+      "status": "present",
+      "evidence": "23 tree entries scanned"
+    },
+    {
+      "element": "config",
+      "status": "present",
+      "evidence": "no env vars detected — section states this explicitly"
+    },
+    {
+      "element": "tests",
+      "status": "placeholder",
+      "evidence": "no test script or test files found"
+    },
+    {
+      "element": "contributing",
+      "status": "placeholder",
+      "evidence": "no CONTRIBUTING file found"
+    },
+    {
+      "element": "license",
+      "status": "missing",
+      "evidence": "no LICENSE file or license field found"
+    },
+    {
+      "element": "badges/links",
+      "status": "placeholder",
+      "evidence": "no repository or homepage URL in manifest"
+    }
+  ],
+  "score": {
+    "present": 5,
+    "total": 10,
+    "percent": 50
+  },
+  "placeholders": [
+    "pitch (placeholder)",
+    "tests (placeholder)",
+    "contributing (placeholder)",
+    "license (missing)",
+    "badges/links (placeholder)"
+  ],
+  "notes": [
+    "Existing README.md found — this draft was written separately and did NOT overwrite it. Review and merge by hand.",
+    "Every fact above comes from files in the repo. Bracketed placeholders mark what the repo does not prove — fill them, never guess them."
+  ]
+}

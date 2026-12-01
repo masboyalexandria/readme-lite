@@ -1,0 +1,117 @@
+{
+  "tool": "README Lite",
+  "repo": "/home/hatch/workspace/agensi-readme-lite/readme-lite/examples/bare-repo",
+  "title": "Bare Repo",
+  "facts": {
+    "name": "bare-repo",
+    "description": null,
+    "version": "0.1.0",
+    "private": false,
+    "packageManager": "npm",
+    "installCommand": "npm install",
+    "scripts": {
+      "start": "node src/index.js"
+    },
+    "entryPoints": [
+      "src/index.js"
+    ],
+    "modules": [
+      {
+        "path": "src/index.js",
+        "exports": [
+          "main"
+        ]
+      },
+      {
+        "path": "src/util.js",
+        "exports": [
+          "greet",
+          "VERSION"
+        ]
+      }
+    ],
+    "envVars": [
+      "PORT"
+    ],
+    "envSources": [
+      "src/index.js"
+    ],
+    "testCommand": null,
+    "testFiles": [],
+    "license": null,
+    "licenseFile": null,
+    "contributing": false,
+    "repository": null,
+    "homepage": null,
+    "existingReadme": null,
+    "existingReadmeHeadings": []
+  },
+  "checklist": [
+    {
+      "element": "pitch",
+      "status": "placeholder",
+      "evidence": "no description in package.json/pyproject/Cargo.toml"
+    },
+    {
+      "element": "install",
+      "status": "present",
+      "evidence": "npm install (package manager: npm)"
+    },
+    {
+      "element": "usage example",
+      "status": "present",
+      "evidence": "scripts: start"
+    },
+    {
+      "element": "features",
+      "status": "present",
+      "evidence": "2 module(s) with exports found"
+    },
+    {
+      "element": "structure",
+      "status": "present",
+      "evidence": "4 tree entries scanned"
+    },
+    {
+      "element": "config",
+      "status": "present",
+      "evidence": "1 env var name(s) documented"
+    },
+    {
+      "element": "tests",
+      "status": "placeholder",
+      "evidence": "no test script or test files found"
+    },
+    {
+      "element": "contributing",
+      "status": "placeholder",
+      "evidence": "no CONTRIBUTING file found"
+    },
+    {
+      "element": "license",
+      "status": "missing",
+      "evidence": "no LICENSE file or license field found"
+    },
+    {
+      "element": "badges/links",
+      "status": "placeholder",
+      "evidence": "no repository or homepage URL in manifest"
+    }
+  ],
+  "score": {
+    "present": 5,
+    "total": 10,
+    "percent": 50
+  },
+  "placeholders": [
+    "pitch (placeholder)",
+    "tests (placeholder)",
+    "contributing (placeholder)",
+    "license (missing)",
+    "badges/links (placeholder)"
+  ],
+  "notes": [
+    "No existing README found.",
+    "Every fact above comes from files in the repo. Bracketed placeholders mark what the repo does not prove — fill them, never guess them."
+  ]
+}
