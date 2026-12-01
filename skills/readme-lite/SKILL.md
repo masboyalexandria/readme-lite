@@ -1,6 +1,7 @@
 ---
 name: readme-lite
 description: Draft a repo README from real facts in one pass. Scans the actual codebase — manifest, scripts, modules, env vars, license — and writes a README with real install/run commands plus a 10-element completeness score. Anything the repo does not prove becomes an explicit [BRACKETED PLACEHOLDER], never invented prose.
+license: MIT
 ---
 
 # README Lite — Repo README in One Pass

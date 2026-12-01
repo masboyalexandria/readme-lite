@@ -35,7 +35,7 @@ Hard rules baked into the skill: no invented facts, env names only, and it never
 ```sh
 git clone https://github.com/masboyalexandria/readme-lite.git
 cd readme-lite
-node scripts/readme.mjs <repo-dir> [--out <dir>] [--name <display name>]
+node skills/readme-lite/scripts/readme.mjs <repo-dir> [--out <dir>] [--name <display name>]
 ```
 
 Writes `readme-draft.md` and `readme-report.json`. Deterministic — same repo in, same draft out. No API key.
@@ -43,10 +43,10 @@ Writes `readme-draft.md` and `readme-report.json`. Deterministic — same repo i
 Try the bundled bare-repo example:
 
 ```sh
-node scripts/readme.mjs examples/bare-repo
+node skills/readme-lite/scripts/readme.mjs skills/readme-lite/examples/bare-repo
 ```
 
-To use it as an agent skill, load `SKILL.md` into your agent (Claude Code and other `SKILL.md`-compatible agents) — the agent runs the scan, reviews the draft against the score, and hands it over with the placeholders explained.
+To use it as an agent skill, load `skills/readme-lite/SKILL.md` into your agent (Claude Code and other `SKILL.md`-compatible agents) — the agent runs the scan, reviews the draft against the score, and hands it over with the placeholders explained.
 
 ## Real example results
 
@@ -58,7 +58,7 @@ To use it as an agent skill, load `SKILL.md` into your agent (Claude Code and ot
 - Config section states plainly that no env vars were detected
 - `[PITCH NEEDED]`, `[TESTS NEEDED]`, `[LICENSE NEEDED]` — the repo proves none of these, so the draft invents none of them
 
-**Bare-repo run** (no README, no description, no license — bundled in `examples/`): the draft still documents its real `npm run start`, its two modules' exports, and its `PORT` env var — five explicit placeholders mark the rest. Score 5/10.
+**Bare-repo run** (no README, no description, no license — bundled in `skills/readme-lite/examples/`): the draft still documents its real `npm run start`, its two modules' exports, and its `PORT` env var — five explicit placeholders mark the rest. Score 5/10.
 
 ## Honest limits
 
