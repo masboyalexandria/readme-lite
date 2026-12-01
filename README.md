@@ -68,7 +68,7 @@ The scan reads files, it does not execute code — a broken script in `package.j
 
 Documenting the repo is step one. **Release Pack Pro** takes it from there: split commits into a clean release, with the changelog and release notes generated from real git history. Find it on the creator profile: https://www.agensi.io/creators/masboyalexandria
 
-Pairs well with [Landing Page Forge](https://www.agensi.io/skills/landing-page-forge-copy-design-in-one-file) ($14.99) — turn the finished README's pitch and features into a one-file landing page: document the repo → ship the release → give it a public face.
+Pairs well with [Landing Page Builder](https://www.agensi.io/skills/landing-page-builder-copy-design-in-one-file) ($12.74 deal, was $14.99) — turn the finished README's pitch and features into a one-file landing page: document the repo → ship the release → give it a public face.
 
 ## License
 
