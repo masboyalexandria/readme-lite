@@ -6,16 +6,16 @@
 
 **Free · Zero dependencies · Node 22+ · Fully local**
 
-## Get it on Agensi (free)
+## Run it free on Agensi
 
-README Generator is a free agent skill on Agensi — one-click install for Claude Code and other AI agents:
+**Run it free on Agensi: https://www.agensi.io/skills/readme-generator-a-readme-people-actually-read**
 
-**👉 https://www.agensi.io/r/MASBOY?to=/skills/readme-generator-a-readme-people-actually-read**
+README Generator is a free agent skill on Agensi. Connect your AI agent to Agensi once via MCP, then ask your agent to run README Generator — no local install needed.
 
-Links to Agensi on this page are affiliate links — if you join through them, I earn a commission on purchases for 6 months at no extra cost to you.
+Affiliate link to the same listing: https://www.agensi.io/r/MASBOY?to=/skills/readme-generator-a-readme-people-actually-read
+Affiliate link — I earn a share if you buy through it. Links to Agensi on this page are affiliate links — if you join through them, I earn a commission on purchases for 6 months at no extra cost to you.
 
-
-*(This repo contains the full skill source — clone it and run it today.)*
+*(This repo is the public demo/showcase. To run the skill with your agent, use the Agensi listing above; the tool below also runs standalone from this repo.)*
 
 ## What it does
 
@@ -32,6 +32,20 @@ What the draft contains:
 - **A completeness score** — 10 elements (pitch, install, usage example, features, structure, config, tests, contributing, license, badges/links), each scored present/placeholder/missing with the evidence in a JSON report. The placeholders are your to-do list; the score is never inflated with generic prose.
 
 Hard rules baked into the skill: no invented facts, env names only, and it never overwrites an existing README — it writes a draft for you to review.
+
+## Install as an agent skill
+
+```sh
+npx skills add masboyalexandria/readme-lite
+```
+
+Or with the GitHub CLI:
+
+```sh
+gh skill install masboyalexandria/readme-lite
+```
+
+Prefer zero setup? Run it free on Agensi instead — see the link at the top.
 
 ## Quick start
 
